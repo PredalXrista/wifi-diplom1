@@ -1,0 +1,12 @@
+{
+  "measurements": 0,
+  "connected_measurements": 0,
+  "availability_percent": null,
+  "first_timestamp": null,
+  "last_timestamp": null,
+  "connection_count": 0,
+  "connection_events": 0,
+  "ssid_list": [],
+  "bssid_list": [],
+  "stats": {}
+}

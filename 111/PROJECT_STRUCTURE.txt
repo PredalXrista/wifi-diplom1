@@ -1,0 +1,34 @@
+Wi-Fi Monitor — улучшенная структура проекта
+
+app.py                         — Streamlit-интерфейс, вкладки и управление мониторингом
+monitor_cli.py                 — консольный запуск мониторинга
+requirements.txt               — зависимости Python
+config.example.json            — пример конфигурации
+run_app_linux_macos.sh         — запуск на Linux/macOS
+run_app_windows.bat            — запуск на Windows
+data/wifi_monitor.db           — пример SQLite базы
+report/                        — папка для генерируемых отчетов
+
+wifi_core/
+  __init__.py                  — пакет ядра приложения
+  models.py                    — dataclass-модели измерений
+  database.py                  — SQLite, таблицы, миграции, загрузка данных
+  collector.py                 — единый сбор Wi‑Fi, скорости, клиентов роутера и сохранение измерения
+  wifi_info.py                 — получение SSID/BSSID/сигнала средствами ОС
+  yandex_internetometer.py     — измерение скорости через Яндекс Интернетометр
+  router_clients.py            — безопасный подсчет клиентов через ARP/API
+  alerts.py                    — пороговые уведомления
+  analytics.py                 — базовая статистика
+  expert.py                    — Wi‑Fi Quality Score, рекомендации, прогноз, проблемные интервалы, зоны, до/после
+  plots.py                     — PNG-графики для отчетов
+  reports.py                   — PDF/HTML/JSON/CSV/TXT отчеты
+  auth.py                      — локальная авторизация
+  safe_device_admin.py         — безопасная инвентаризация устройств
+  parental_control.py          — родительский контроль, профили и pause/resume через легальный API
+  website_filter.py            — фильтрация сайтов и экспорт правил
+
+Документация:
+  README.md                    — запуск и описание
+  README_PARENTAL_CONTROL.md   — родительский контроль и фильтрация
+  DIPLOMA_EXPLANATION.md       — объяснение для диплома
+  PROJECT_STRUCTURE.txt        — этот файл

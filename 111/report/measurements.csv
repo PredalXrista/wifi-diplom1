@@ -1,0 +1,1 @@
+﻿id,timestamp,os_name,connected,ssid,bssid,signal_percent,signal_dbm,rx_rate_mbps,tx_rate_mbps,link_speed_mbps,download_mbps,upload_mbps,ping_ms,speedtest_server,connection_event,connection_count,clients_count,clients_source,errors

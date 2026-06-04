@@ -1,0 +1,25 @@
+{
+  "db_path": "data/wifi_monitor.db",
+  "report_dir": "report",
+  "interval_minutes": 10,
+  "duration_hours": 24,
+  "skip_speed_check": false,
+  "skip_upload": false,
+  "yandex_url": "https://yandex.com/internet",
+  "yandex_timeout": 240,
+  "yandex_headless": true,
+  "thresholds": {
+    "alert_on_disconnect": true,
+    "min_download_mbps": 10,
+    "min_upload_mbps": 3,
+    "max_ping_ms": 100,
+    "min_signal_percent": 45
+  },
+  "router": {
+    "mode": "disabled",
+    "url": "",
+    "token": "",
+    "username": "",
+    "password": ""
+  }
+}

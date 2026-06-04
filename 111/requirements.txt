@@ -1,0 +1,8 @@
+streamlit>=1.39
+pandas>=2.2
+plotly>=5.22
+matplotlib>=3.8
+reportlab>=4.2
+requests>=2.32
+playwright>=1.45
+plyer>=2.1
