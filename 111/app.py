@@ -212,8 +212,6 @@ def sidebar_config() -> Dict[str, Any]:
         value=cloud_detected,
         help="Включите для Streamlit Cloud/VPS. В облаке нет Wi‑Fi-адаптера пользователя, поэтому реальные локальные измерения заменяются демонстрационными данными.",
     )
-    if cloud_detected and demo_mode:
-        st.sidebar.info("Обнаружена облачная Linux-среда без iw/nmcli. Реальная диагностика Wi‑Fi доступна только при локальном запуске, поэтому включен демо-режим.")
 
     st.sidebar.subheader("Яндекс Интернетометр")
     skip_speed_check = st.sidebar.checkbox("Не запускать проверку скорости", value=False)
@@ -972,8 +970,6 @@ def main() -> None:
     st.caption("Локальное веб-приложение для сбора, анализа, визуализации и отчетности по параметрам Wi‑Fi-сети.")
 
     config = sidebar_config()
-    if config.get("demo_mode"):
-        st.warning("Включен облачный демо-режим: приложение показывает работу интерфейса, аналитики, графиков и отчетов на демонстрационных измерениях. Для реального считывания Wi‑Fi запустите проект локально на ноутбуке/ПК с Wi‑Fi-адаптером.")
     db_path = config["db_path"]
     report_dir = config["report_dir"]
     init_db(db_path)
